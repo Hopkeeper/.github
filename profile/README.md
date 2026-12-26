@@ -21,8 +21,13 @@ brew install --cask hopkeeper/hopkeeper/hopkeeper@beta
 
 Every feature is free for the first 14 days, with no account and no payment card. After that, most of the app stays free.
 
+## Bugs, requests and questions
+
+Report a bug or ask for a feature in [Hopkeeper/feedback](https://github.com/Hopkeeper/feedback). Questions and ideas go to its [Discussions](https://github.com/Hopkeeper/feedback/discussions). For a security problem, follow the [security policy](https://github.com/Hopkeeper/feedback/security/policy) and do not post it in public.
+
 ## Repositories
 
+- [feedback](https://github.com/Hopkeeper/feedback): bug reports, feature requests and questions.
 - [homebrew-hopkeeper](https://github.com/Hopkeeper/homebrew-hopkeeper): the Homebrew tap for the Mac app.
 
 ## Contact

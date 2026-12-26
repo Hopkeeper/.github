@@ -1,6 +1,6 @@
 # Hopkeeper
 
-Hopkeeper is a native app for your SSH config, keys, known hosts and tunnels, for Linux and macOS. The Linux beta is open. The macOS app comes later.
+Hopkeeper is a native app for your SSH config, keys, known hosts and tunnels, for macOS and Linux. The beta is open on both.
 
 - **Lossless config editor.** Edit `~/.ssh/config` visually. Comments, blank lines and `Include` files stay exactly as they were.
 - **In-process tunnels.** Run `-L`, `-R` and `-D` forwards without a Terminal window or an `ssh` process. A dropped tunnel reconnects on its own.
@@ -11,9 +11,13 @@ Hopkeeper is a native app for your SSH config, keys, known hosts and tunnels, fo
 
 ## Get it
 
-**Linux:** the beta is at [hopkeeper.app](https://hopkeeper.app/), as `.deb`, `.rpm` and Flatpak packages.
+**macOS:** the beta is at [hopkeeper.app](https://hopkeeper.app/#download), as a `.dmg` for macOS 15 or later. Apple has not checked the app, so macOS blocks its first start, and the website says how to open it. With Homebrew:
 
-**macOS:** the app comes later. It will need macOS 15 or later.
+```sh
+brew install --cask hopkeeper/hopkeeper/hopkeeper@beta
+```
+
+**Linux:** the beta is at [hopkeeper.app](https://hopkeeper.app/#linux), as `.deb`, `.rpm` and Flatpak packages.
 
 Every feature is free for the first 14 days, with no account and no payment card. After that, most of the app stays free.
 

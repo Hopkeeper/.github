@@ -11,7 +11,7 @@ Hopkeeper is a native app for your SSH config, keys, known hosts and tunnels, fo
 
 ## Get it
 
-**macOS:** the beta is at [hopkeeper.app](https://hopkeeper.app/#download), as a `.dmg` for macOS 15 or later. Apple has not checked the app, so macOS blocks its first start, and the website says how to open it. With Homebrew:
+**macOS:** the beta is at [hopkeeper.app](https://hopkeeper.app/#mac), as a `.dmg` for macOS 15 or later. Apple has not checked the app, so macOS blocks its first start, and the website says how to open it. With Homebrew:
 
 ```sh
 brew install --cask hopkeeper/hopkeeper/hopkeeper@beta

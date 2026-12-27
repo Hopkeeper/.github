@@ -23,7 +23,13 @@ Every feature is free for the first 14 days, with no account and no payment card
 
 ## Bugs, requests and questions
 
-Report a bug or ask for a feature in [Hopkeeper/feedback](https://github.com/Hopkeeper/feedback). Questions and ideas go to its [Discussions](https://github.com/Hopkeeper/feedback/discussions). For a security problem, follow the [security policy](https://github.com/Hopkeeper/feedback/security/policy) and do not post it in public.
+Bugs and requests are handled in public, in [Hopkeeper/feedback](https://github.com/Hopkeeper/feedback):
+
+- [Report a bug](https://github.com/Hopkeeper/feedback/issues/new?template=bug_report.yml)
+- [Ask for a feature](https://github.com/Hopkeeper/feedback/issues/new?template=feature_request.yml)
+- [Ask a question or share an idea](https://github.com/Hopkeeper/feedback/discussions)
+
+For a security problem, follow the [security policy](https://github.com/Hopkeeper/feedback/security/policy) and do not post it in public.
 
 ## Repositories
 
@@ -32,4 +38,4 @@ Report a bug or ask for a feature in [Hopkeeper/feedback](https://github.com/Hop
 
 ## Contact
 
-[contact@hopkeeper.app](mailto:contact@hopkeeper.app)
+For a license, a refund or anything you do not want to post in public: [contact@hopkeeper.app](mailto:contact@hopkeeper.app)
